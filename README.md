@@ -137,6 +137,7 @@ More advanced or complex examples usually merging few concepts and available (i.
 - [MrBenGriffin's examples](https://github.com/MrBenGriffin/or-tools-fun) Models (Delegate Seating) and puzzle solvers.
 - [Packrift carton selection example](https://github.com/Packrift/packaging-optimization-benchmark-corpus/tree/main/examples/ortools-carton-selection) CP-SAT example that screens static packaging carton candidates by orientation and relaxed volume constraints.
 - [Production Scheduling MCP](https://github.com/ArchiPlan-io/production-scheduling-mcp) CP-SAT job-shop model (Python) that schedules order steps on alternative machines around downtime and due dates, served as an MCP server so AI assistants can call it.
+- [PyWorkforce employee rostering example](https://github.com/rodrigo-arenas/pyworkforce/blob/0.6.0/examples/rostering/min_hours_roster.py) Python CP-SAT example that assigns employees to shifts with coverage requirements, unavailable shifts, and employee preferences.
 
 ### Internal
 
