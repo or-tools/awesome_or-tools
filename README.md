@@ -154,6 +154,7 @@ Reading materials related to OR-Tools internals.
 - [Python wrapper](https://github.com/google/or-tools/blob/main/ortools/python/README.md).
 - [Java wrapper](https://github.com/google/or-tools/blob/main/ortools/java/README.md).
 - [.Net wrapper](https://github.com/google/or-tools/blob/main/ortools/dotnet/README.md).
+- [cpsatgo](https://github.com/egoisutolabs/cpsatgo) Community Go package for CP-SAT that works with `go get`.
 
 #### Algorithms
 
